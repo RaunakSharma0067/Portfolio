@@ -9,7 +9,7 @@ function Header() {
           to="/"
           className="text-3xl font-bold text-white transition-all duration-300 hover:text-green-400 hover:drop-shadow-[0_0_15px_#39FF14]"
         >
-          Raunak<span className="text-green-400">.</span>
+          Raunak Sharma<span className="text-green-400"> | MERN STACK DEVELOPER </span>
         </Link>
 
         {/* Navigation */}
